@@ -3,7 +3,7 @@ export interface Project {
   id: number;
   title: string;
   description: string;
-  role?: string;
+  role: string;
   category: string;
   technologies: string[];
   image?: string;

@@ -11,7 +11,7 @@ export default function Hero() {
         <div className="max-w-2xl">
           <p className="mb-7 flex items-center gap-3 text-[11px] uppercase tracking-[0.16em] text-[#666]">
             <span className="h-2 w-2 bg-[#2563eb]" aria-hidden="true" />
-            Hello, Visitor!
+            Hello, Everyone!!
           </p>
 
           <h1 className="text-4xl font-bold leading-[1.08] tracking-[-0.06em] text-[#171717] sm:text-5xl md:text-6xl lg:text-7xl">

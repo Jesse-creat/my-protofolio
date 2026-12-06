@@ -6,10 +6,10 @@ export const projects: Project[] = [
     title: "School Management Information System",
     category: "Full-Stack Development",
     description:
-      "A school management system designed to support school data and operational management.",
+      "A website for managing and presenting school-related information in one place.",
     role: "Full-Stack Developer",
     status: "COMPLETED",
-    technologies: ["React", "PHP", "MySQL", "cPanel"],
+    technologies: ["React", "PHP", "MySQL", "Tailwind CSS"],
     image: "/projects/sdn-turi.png",
   },
   {
@@ -17,29 +17,29 @@ export const projects: Project[] = [
     title: "Community Package Management System",
     category: "Software Quality Assurance",
     description:
-      "Software testing project involving functional testing, unit testing, and user acceptance testing.",
+      "A system for managing packages within a community.",
     role: "Quality Assurance",
     status: "COMPLETED",
-    technologies: ["Vitest", "Black-Box Testing", "UAT"],
+    technologies: ["Black-Box Testing", "Unit Testing", "Vitest", "UAT"],
     image: "/projects/paket-warga.png",
   },
   {
     id: 3,
-    title: "Ride-Hailing Application",
+    title: "Go-Nesa",
     category: "Project Leadership",
     description:
-      "A simple ride-hailing application prototype developed through team collaboration.",
+      "A ride-hailing app prototype for booking transportation.",
     role: "Project Leader",
     status: "COMPLETED",
-    technologies: ["Team Leadership", "Deployment", "Presentation"],
+    technologies: ["Flutter", "Dart"],
     image: "/projects/go-nesa.png",
   },
   {
     id: 4,
-    title: "Game Store Platform Prototype",
+    title: "Bakoel Game",
     category: "Web Development",
     description:
-      "A web-based game purchasing prototype inspired by Steam.",
+      "A digital game storefront prototype for browsing and purchasing games.",
     role: "Web Developer",
     status: "PROTOTYPE",
     technologies: ["Java", "Spring Boot", "HTML", "CSS"],
@@ -47,13 +47,13 @@ export const projects: Project[] = [
   },
   {
     id: 5,
-    title: "Gadget Comparison & Purchasing System",
+    title: "Smartcheck",
     category: "Frontend Development",
     description:
-      "A prototype for gadget comparison and purchasing with user authentication interfaces.",
-    role: "Frontend Developer",
+      "A web application prototype for comparing gadgets and purchasing products.",
+    role: "Front-End Developer",
     status: "PROTOTYPE",
-    technologies: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    technologies: ["React", "CSS"],
     image: "/projects/smartcheck.png",
   },
   {
@@ -61,10 +61,10 @@ export const projects: Project[] = [
     title: "Layar Tancep",
     category: "Mobile Development",
     description:
-      "A movie streaming application prototype featuring movie catalogs, search, and watchlist.",
+      "A movie streaming app prototype for browsing, searching, and saving movies to a personal watchlist.",
     role: "Mobile Developer",
     status: "PROTOTYPE",
-    technologies: ["Flutter", "Dart", "UI/UX"],
+    technologies: ["Flutter", "Dart", "CSS"],
     image: "/projects/layar-tancep.png",
   },
 ];

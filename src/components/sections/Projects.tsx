@@ -1,8 +1,6 @@
 
 import { projects } from "@/data/projects";
 import ProjectCard from "@/components/ui/ProjectCard";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 
 export default function Projects() {
   return (
@@ -24,15 +22,12 @@ export default function Projects() {
               project collaboration, and software quality.
             </p>
           </div>
-          <Link
-            href="#projects-list"
-            className="inline-flex shrink-0 items-center gap-2 pb-1 text-xs text-[#666] transition-colors hover:text-[#2563eb]"
-          >
-            See all projects <ArrowRight size={14} aria-hidden="true" />
-          </Link>
         </div>
 
-        <div id="projects-list" className="flex flex-col gap-4">
+        <div
+          id="projects-list"
+          className="grid grid-cols-1 items-stretch gap-5 md:grid-cols-2 lg:grid-cols-3"
+        >
           {projects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
