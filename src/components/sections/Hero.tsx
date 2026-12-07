@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 
@@ -43,41 +44,28 @@ export default function Hero() {
           <div className="mt-12 flex items-center gap-3 text-[10px] uppercase tracking-widest text-[#999]">
             <span>Scroll to explore</span>
             <span className="h-px w-10 bg-[#e5e5e5]" aria-hidden="true" />
-            <span>01 — 06</span>
+            <span>01 — 05</span>
           </div>
         </div>
 
-        <div className="mx-auto w-full max-w-[460px]" aria-hidden="true">
+        <div className="mx-auto w-full max-w-[460px]">
           <div className="mb-3 flex items-center justify-between text-[10px] uppercase tracking-widest text-[#999]">
-            <span>Fig. 01 / Spatial study</span>
+            <span>Fig. 01 / Profile portrait</span>
             <span>Surabaya, ID</span>
           </div>
-          <div className="wireframe-grid grid aspect-square grid-cols-6 grid-rows-6 gap-px border border-[#e5e5e5] bg-[#e5e5e5] p-px">
-            <div className="col-span-4 row-span-3 flex flex-col justify-between bg-[#fafafa] p-4 sm:p-6">
-              <span className="text-[10px] text-[#999]">LAYOUT / 001</span>
-              <span className="text-4xl font-light tracking-[-0.12em] text-[#171717] sm:text-6xl">
-                {"{ }"}
-              </span>
-              <span className="h-px w-2/3 bg-[#e5e5e5]" />
-            </div>
-            <div className="col-span-2 row-span-2 bg-white" />
-            <div className="col-span-2 row-span-2 flex items-center justify-center bg-[#f2f2f2]">
-              <span className="h-8 w-8 border border-[#d4d4d4]" />
-            </div>
-            <div className="col-span-2 row-span-3 flex flex-col justify-end gap-2 bg-[#f2f2f2] p-3 sm:p-5">
-              <span className="h-px w-full bg-[#d4d4d4]" />
-              <span className="h-px w-3/4 bg-[#d4d4d4]" />
-              <span className="text-[9px] text-[#999]">BUILD / TEST / SHIP</span>
-            </div>
-            <div className="col-span-2 row-span-1 bg-white" />
-            <div className="col-span-2 row-span-2 flex items-center justify-center bg-[#171717]">
-              <span className="text-xs tracking-widest text-white">A.D.</span>
-            </div>
-            <div className="col-span-2 row-span-1 bg-[#fafafa]" />
+          <div className="relative aspect-square overflow-hidden border border-[#e5e5e5] bg-[#f2f2f2]">
+            <Image
+              src="/images/profile.png"
+              alt="Portrait of Anton Dwi Atmoko"
+              fill
+              loading="eager"
+              sizes="(max-width: 767px) calc(100vw - 2.5rem), (max-width: 1200px) 42vw, 460px"
+              className="object-cover object-[center_32%]"
+            />
           </div>
           <div className="mt-3 flex justify-between text-[10px] text-[#999]">
-            <span>DESIGN SYSTEM / 01</span>
-            <span>GEOMETRIC / 01</span>
+            <span>PROFILE / 01</span>
+            <span>ANTON DWI ATMOKO</span>
           </div>
         </div>
       </div>

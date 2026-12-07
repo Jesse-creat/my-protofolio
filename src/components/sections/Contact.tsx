@@ -10,7 +10,7 @@ export default function Contact() {
       <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-[0.7fr_1.3fr] md:gap-20">
         <div>
           <p className="text-[11px] uppercase tracking-[0.16em] text-[#2563eb]">
-            05 / Contact
+            04 / Contact
           </p>
           <h2 className="mt-4 text-xl font-bold tracking-[-0.05em] text-[#171717] sm:text-3xl md:text-4xl">
             Let&apos;s talk.
