@@ -1,4 +1,3 @@
-import { Mail, ExternalLink } from "lucide-react";
 import SocialLinks from "@/components/ui/SocialLinks";
 
 export default function Contact() {
@@ -22,14 +21,6 @@ export default function Contact() {
             I&apos;m open to internship opportunities, collaborations, and
             thoughtful conversations about software. Feel free to get in touch.
           </p>
-          <a
-            href="mailto:antonatmoko2@gmail.com"
-            className="mt-7 inline-flex max-w-full flex-wrap items-center gap-3 break-all border border-[#171717] bg-[#171717] px-5 py-3 text-xs text-white transition-colors duration-200 hover:bg-[#333]"
-          >
-            <Mail size={15} aria-hidden="true" />
-            antonatmoko2@gmail.com
-            <ExternalLink size={13} aria-hidden="true" />
-          </a>
           <div className="mt-7">
             <SocialLinks />
           </div>

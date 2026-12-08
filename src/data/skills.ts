@@ -10,6 +10,7 @@ export const skillGroups: SkillGroup[] = [
       { name: "Next.js", category: "Frontend" },
       { name: "TypeScript", category: "Frontend" },
       { name: "Tailwind CSS", category: "Frontend" },
+      { name: "Flutter", category: "Frontend" },
     ],
   },
   {
@@ -20,6 +21,8 @@ export const skillGroups: SkillGroup[] = [
       { name: "PHP", category: "Backend" },
       { name: "Java Spring Boot", category: "Backend" },
       { name: "RESTful API", category: "Backend" },
+      { name: "MySQL", category: "Backend" },
+      { name: "PostgreSQL", category: "Backend" },
     ],
   },
   {
@@ -30,16 +33,6 @@ export const skillGroups: SkillGroup[] = [
       { name: "Unit Testing", category: "Testing" },
       { name: "UAT", category: "Testing" },
       { name: "Vitest", category: "Testing" },
-    ],
-  },
-  {
-    title: "Tools & Others",
-    description: "Tools and technologies supporting development.",
-    skills: [
-      { name: "Git", category: "Tools" },
-      { name: "GitHub", category: "Tools" },
-      { name: "Flutter", category: "Tools" },
-      { name: "Machine Learning", category: "Tools" },
     ],
   },
 ];
