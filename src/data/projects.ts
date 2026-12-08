@@ -11,6 +11,8 @@ export const projects: Project[] = [
     status: "COMPLETED",
     technologies: ["React", "PHP", "MySQL", "Tailwind CSS"],
     image: "/projects/sdn-turi.png",
+    githubUrl:
+      "https://github.com/Jesse-creat/sdn-turi-2",
   },
   {
     id: 2,
@@ -22,6 +24,8 @@ export const projects: Project[] = [
     status: "COMPLETED",
     technologies: ["Black-Box Testing", "Unit Testing", "Vitest", "UAT"],
     image: "/projects/paket-warga.png",
+    githubUrl:
+      "https://github.com/Argandhi23/sistem-paket-warga",
   },
   {
     id: 3,
@@ -31,8 +35,9 @@ export const projects: Project[] = [
       "A ride-hailing app prototype for booking transportation.",
     role: "Project Leader",
     status: "COMPLETED",
-    technologies: ["Flutter", "Dart"],
+    technologies: ["Flutter", "Dart", "MongoDB"],
     image: "/projects/go-nesa.png",
+    githubUrl: "https://github.com/Jesse-creat/Go-NESA",
   },
   {
     id: 4,
@@ -44,6 +49,7 @@ export const projects: Project[] = [
     status: "PROTOTYPE",
     technologies: ["Java", "Spring Boot", "HTML", "CSS"],
     image: "/projects/bakoel-game.png",
+    githubUrl: "https://github.com/Jesse-creat/Project-UAS",
   },
   {
     id: 5,
@@ -53,8 +59,9 @@ export const projects: Project[] = [
       "A web application prototype for comparing gadgets and purchasing products.",
     role: "Front-End Developer",
     status: "PROTOTYPE",
-    technologies: ["React", "CSS"],
+    technologies: ["React", "CSS", "MySQL"],
     image: "/projects/smartcheck.png",
+    githubUrl: "https://github.com/faizramadhani01/kelompok-8-smartcheck",
   },
   {
     id: 6,
@@ -66,5 +73,6 @@ export const projects: Project[] = [
     status: "PROTOTYPE",
     technologies: ["Flutter", "Dart", "CSS"],
     image: "/projects/layar-tancep.png",
+    githubUrl: "https://github.com/Jesse-creat/LayarTancep",
   },
 ];

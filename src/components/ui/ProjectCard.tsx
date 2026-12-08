@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import { ArrowUpRight, CodeXml } from "lucide-react";
+import { GithubIcon } from "@/components/ui/SocialLinks";
 import type { Project } from "@/types/project";
 
 interface ProjectCardProps {
@@ -13,6 +14,19 @@ export default function ProjectCard({
   return (
     <article className="group flex h-full min-w-0 flex-col overflow-hidden rounded-xl border border-border bg-surface shadow-sm transition duration-200 hover:-translate-y-1 hover:border-border-strong hover:shadow-md">
       <div className="project-preview-grid relative aspect-[16/10] overflow-hidden bg-secondary">
+        {project.githubUrl && (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`View ${project.title} source code on GitHub`}
+            className="absolute right-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-full bg-black px-3 py-1.5 text-xs font-semibold text-white shadow-md transition-transform hover:scale-105"
+          >
+            <GithubIcon size={15} />
+            GitHub
+          </a>
+        )}
+
         {project.image ? (
           <Image
             src={project.image}
@@ -71,20 +85,8 @@ export default function ProjectCard({
           ))}
         </div>
 
-        {(project.githubUrl || project.demo || project.liveUrl) && (
+        {(project.demo || project.liveUrl) && (
           <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-border pt-4">
-            {project.githubUrl && (
-              <a
-                href={project.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label={`View ${project.title} source code on GitHub`}
-                className="inline-flex items-center gap-1.5 text-xs text-muted transition-colors hover:text-primary"
-              >
-                GitHub <ArrowUpRight size={13} aria-hidden="true" />
-              </a>
-            )}
-
             {(project.demo || project.liveUrl) && (
               <a
                 href={project.demo ?? project.liveUrl}
