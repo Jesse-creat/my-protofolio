@@ -1,5 +1,5 @@
 
-function GithubIcon({ size }: { size: number }) {
+export function GithubIcon({ size }: { size: number }) {
   return (
     <svg
       width={size}
@@ -13,7 +13,7 @@ function GithubIcon({ size }: { size: number }) {
   );
 }
 
-function LinkedinIcon({ size }: { size: number }) {
+export function LinkedinIcon({ size }: { size: number }) {
   return (
     <svg
       width={size}
@@ -84,7 +84,7 @@ export default function SocialLinks() {
             }
             aria-label={social.name}
             title={social.name}
-            className="flex h-10 w-10 items-center justify-center border border-[#e5e5e5] text-[#666] transition-colors duration-200 hover:border-[#171717] hover:bg-[#171717] hover:text-white"
+            className="flex h-10 w-10 items-center justify-center border border-border text-muted transition-colors duration-200 hover:border-foreground hover:bg-foreground hover:text-background"
           >
             <Icon size={19} />
           </a>

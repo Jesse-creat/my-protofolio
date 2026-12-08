@@ -19,11 +19,11 @@ export default function Button({
 }: ButtonProps) {
   const styles = {
     primary:
-      "border border-[#171717] bg-[#171717] text-white hover:bg-[#333]",
+      "border border-foreground bg-foreground text-background hover:opacity-80",
     secondary:
-      "border border-[#e5e5e5] bg-[#f2f2f2] text-[#171717] hover:bg-[#e5e5e5]",
+      "border border-border bg-secondary text-foreground hover:bg-border",
     outline:
-      "border border-[#e5e5e5] text-[#171717] hover:bg-[#f2f2f2]",
+      "border border-border text-foreground hover:bg-secondary",
   };
 
   const classes = `inline-flex items-center justify-center gap-2 px-5 py-3 text-xs font-medium transition-colors duration-200 ${styles[variant]} ${className}`;
