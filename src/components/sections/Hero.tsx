@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDownRight, ArrowUpRight } from "lucide-react";
+import { ArrowDownRight } from "lucide-react";
 
 export default function Hero() {
   return (
@@ -10,8 +10,7 @@ export default function Hero() {
     >
       <div className="mx-auto grid w-full max-w-6xl items-center gap-14 md:grid-cols-[1.1fr_0.9fr] md:gap-16">
         <div className="max-w-2xl">
-          <p className="mb-7 flex items-center gap-3 text-[11px] uppercase tracking-[0.16em] text-muted">
-            <span className="h-2 w-2 bg-primary" aria-hidden="true" />
+          <p className="mb-7 text-[11px] uppercase tracking-[0.16em] text-muted">
             Hello, Everyone!!
           </p>
 
@@ -32,13 +31,6 @@ export default function Hero() {
             >
               Learn More About Me <ArrowDownRight size={15} aria-hidden="true" />
             </Link>
-            <a
-              href="/cv/Anton%20Dwi%20Atmoko%20-%20CV.pdf"
-              download
-              className="inline-flex items-center gap-1 text-xs text-muted transition-colors hover:text-primary"
-            >
-              View CV <ArrowUpRight size={14} aria-hidden="true" />
-            </a>
           </div>
 
           <div className="mt-12 flex items-center gap-3 text-[10px] uppercase tracking-widest text-subtle">
@@ -50,7 +42,6 @@ export default function Hero() {
 
         <div className="mx-auto w-full max-w-[460px]">
           <div className="mb-3 flex items-center justify-between text-[10px] uppercase tracking-widest text-subtle">
-            <span>Fig. 01 / Profile portrait</span>
             <span>Surabaya, ID</span>
           </div>
           <div className="relative aspect-square overflow-hidden border border-border bg-secondary">
@@ -64,7 +55,6 @@ export default function Hero() {
             />
           </div>
           <div className="mt-3 flex justify-between text-[10px] text-subtle">
-            <span>PROFILE / 01</span>
             <span>ANTON DWI ATMOKO</span>
           </div>
         </div>
