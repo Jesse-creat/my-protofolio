@@ -69,8 +69,6 @@ export default function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
-                target={link.external ? "_blank" : undefined}
-                rel={link.external ? "noopener noreferrer" : undefined}
                 aria-label={link.name}
                 className="dock-item group relative flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-border text-muted transition duration-200 hover:scale-[1.15] hover:border-foreground hover:bg-secondary hover:text-foreground focus-visible:scale-[1.15] sm:h-11 sm:w-11"
               >
