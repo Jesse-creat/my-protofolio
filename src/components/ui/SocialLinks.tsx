@@ -56,7 +56,7 @@ const socialLinks = [
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/anton-atmoko-ab8723398",
+    href: "https://www.linkedin.com/in/anton-dwi-atmoko",
     icon: LinkedinIcon,
   },
   {

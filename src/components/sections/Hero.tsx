@@ -46,7 +46,7 @@ export default function Hero() {
           </div>
           <div className="relative aspect-square overflow-hidden border border-border bg-secondary">
             <Image
-              src="/images/profile.png"
+              src="/images/profile-new.png"
               alt="Portrait of Anton Dwi Atmoko"
               fill
               loading="eager"
